@@ -1,0 +1,55 @@
+/* This sets up a professional dark mode background and clean font */
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    color: #ff5252;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: #aaaaaa;
+}
+
+/* This is the grid that will hold our earthquake cards side-by-side */
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* This styles the individual earthquake card */
+.card {
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    border-left: 5px solid #ff5252;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.magnitude {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.location {
+    color: #e0e0e0;
+    font-weight: bold;
+}
+
+.time {
+    color: #888888;
+    font-size: 14px;
+}
